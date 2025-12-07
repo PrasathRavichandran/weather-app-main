@@ -1,21 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Weather app</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
 
-</head>
-<body>
+    <link rel="stylesheet" href="./src/styles/main.css" />
 
-  
-  <!-- <div class="attribution">
+    <title>Frontend Mentor | Weather app</title>
+  </head>
+  <body>
+    <main>
+      <!-- Header -->
+      <header>
+        <div>
+          <img src="./src/assets/images/logo.svg" />
+        </div>
+        <div class="units-menu">
+          <button
+            id="unitsButton"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="unitsDropdown"
+          >
+            <img src="./src/assets/images/icon-units.svg" />
+            <p class="bricolage-grotesque">Units</p>
+            <img src="./src/assets/images/icon-dropdown.svg" />
+          </button>
+
+          <div
+            id="unitsDropdown"
+            class="dropdown bricolage-grotesque"
+            role="menu"
+            aria-hidden="true"
+          >
+            <button>
+              <p>Switch to imperial</p>
+            </button>
+            <div>
+              <label>Temperature</label>
+              <button>
+                <p>Celcius (C)</p>
+              </button>
+              <button>
+                <p>Fahrenheit (F)</p>
+              </button>
+            </div>
+            <div>
+              <label>Wind speed</label>
+              <button>
+                <p>km/h</p>
+              </button>
+              <button>
+                <p>mph</p>
+              </button>
+            </div>
+            <div>
+              <label>Precipition</label>
+              <button>
+                <p>Millimeters (mm)</p>
+              </button>
+              <button>
+                <p>Inches (in)</p>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+    </main>
+
+    <!-- <div class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Prasath Ravichandran</a>.
   </div> -->
-  <script type="module" src="/src/main.ts"></script>
-</body>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
 </html>

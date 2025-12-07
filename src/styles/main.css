@@ -1,0 +1,175 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap");
+
+:root {
+  --bg: hsl(243, 96%, 9%);
+  --color-700: hsl(243, 23%, 24%);
+  --color-600: hsl(243, 23%, 30%);
+  --color-300: hsl(240, 6%, 70%);
+  --color-0: hsl(0, 0%, 100%);
+}
+
+* {
+  box-sizing: border-box;
+  outline: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.bricolage-grotesque {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+
+  background-color: var(--bg);
+}
+
+main {
+  padding: 15px 12px;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+header > img {
+  display: block;
+}
+
+header > div > img:first-child {
+  width: 150px;
+}
+
+.units-menu {
+  position: relative;
+}
+
+.units-menu > button {
+  display: flex;
+  flex-direction: row;
+  background-color: var(--color-700);
+  gap: 5px;
+  border: none;
+  outline: none;
+  padding: 8.5px 10px;
+  border-radius: 5.65px;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.units-menu > button:hover {
+  background-color: var(--color-600);
+}
+
+.units-menu > button:focus {
+  border-color: var(--color-0);
+}
+
+.units-menu > button > p {
+  letter-spacing: 0.95px;
+  color: var(--color-0);
+  font-weight: 250 !important;
+  font-size: 14px;
+}
+
+.units-menu > button > img:first-child {
+  width: 14px;
+}
+
+.units-menu > button > img:last-child {
+  width: 10px;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 180px;
+  background-color: var(--color-700);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  padding: 4px 4px;
+  border-radius: 5px;
+
+  visibility: hidden;
+
+  z-index: 999;
+
+  opacity: 0;
+  transform-origin: top right;
+  transform: translateY(-4px) scale(0.98);
+  transition: opacity 140ms ease, transform 140ms ease, visibility 140ms;
+  pointer-events: none;
+}
+
+.dropdown.open {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.dropdown > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.dropdown > div:not(:last-child)::after {
+  content: "";
+  border: 0.5px solid var(--color-600);
+  width: 95%;
+  margin: auto;
+}
+
+.dropdown button,
+.dropdown > div > button {
+  width: 100%;
+  padding: 8px 8px;
+  text-align: left;
+  background-color: transparent;
+  border: 0.4px solid transparent;
+  outline: none;
+  color: var(--color-0);
+
+  border-radius: 5px;
+
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+.dropdown > div > label {
+  color: var(--color-300);
+  font-size: 12px;
+  margin: 6px 8px;
+  letter-spacing: 0.5px;
+  font-weight: 300 !important;
+}
+
+.dropdown button:hover,
+.dropdown > div > button:hover {
+  background-color: var(--color-600);
+}
+
+.dropdown button:focus,
+.dropdown > div > button:focus {
+  border-color: var(--color-0);
+}
